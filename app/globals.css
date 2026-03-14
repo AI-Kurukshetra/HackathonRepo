@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply min-h-screen bg-slate-50 text-slate-950 antialiased;
+  font-family: var(--font-body), sans-serif;
+  background-image:
+    radial-gradient(circle at top left, rgba(255, 166, 76, 0.15), transparent 24%),
+    radial-gradient(circle at top right, rgba(93, 52, 242, 0.12), transparent 30%),
+    linear-gradient(180deg, #f8f5ee 0%, #eef3fb 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(15, 23, 42, 0.2) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.18);
+  border-radius: 999px;
+}
+
+::selection {
+  background: rgba(12, 116, 102, 0.18);
+}
+
+.surface {
+  @apply rounded-3xl border border-white/70 bg-white/85 shadow-card backdrop-blur;
+}
+
+.section-grid {
+  @apply grid gap-6 lg:grid-cols-[1.15fr_0.85fr];
+}
+
+.hero-outline {
+  position: absolute;
+  border: 2px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at center, rgba(255, 166, 76, 0.2), rgba(255, 166, 76, 0.04) 58%, transparent 72%);
+  filter: blur(6px);
+}

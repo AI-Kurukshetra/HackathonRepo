@@ -1,0 +1,13 @@
+.next
+node_modules
+.vercel
+.env
+.env.local
+.env.production
+coverage
+dist
+.tools
+.sfdx
+*.log
+*.pid
+*.tsbuildinfo
