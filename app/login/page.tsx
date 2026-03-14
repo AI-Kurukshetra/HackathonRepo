@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { Suspense } from "react";
 import { Stethoscope } from "lucide-react";
 
 import { LoginForm } from "@/components/auth/login-form";
@@ -32,7 +35,9 @@ export default function LoginPage() {
               <h2 className="mt-2 text-3xl font-semibold text-slate-950">Welcome back</h2>
             </div>
 
-            <LoginForm />
+            <Suspense fallback={<div className="text-center text-sm text-slate-500">Loading...</div>}>
+              <LoginForm />
+            </Suspense>
 
             <Link href="/dashboard" className="mt-6 inline-block text-sm font-medium text-brand-700 hover:text-brand-800">
               Continue to demo workspace

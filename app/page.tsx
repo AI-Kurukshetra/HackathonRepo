@@ -38,16 +38,6 @@ const highlights = [
   }
 ];
 
-const advancedFeatureRows = [
-  ["AI-Powered Clinical Documentation", "Auto-generate structured notes from voice or text and reduce documentation burden.", "Innovative"],
-  ["Predictive Patient Risk", "Identify higher-risk patients and support earlier interventions with ML-assisted insights.", "Innovative"],
-  ["Intelligent Scheduling", "Optimize provider utilization, reduce gaps, and improve patient access.", "Important"],
-  ["Real-Time Interoperability Hub", "FHIR-aligned exchange with labs, hospitals, and external providers.", "Important"],
-  ["Voice-Activated Workflows", "Navigation, capture, and task execution through voice-first interaction patterns.", "Innovative"],
-  ["Telehealth Integration", "Virtual visits, remote monitoring, and EHR-connected telehealth workflows.", "Important"],
-  ["Automated Prior Authorization", "Reduce admin burden with AI-assisted payer workflows.", "Important"],
-  ["Population Health Management", "Registry tracking, cohort analysis, and care gap intervention programs.", "Important"]
-];
 
 const whyPoints = [
   {

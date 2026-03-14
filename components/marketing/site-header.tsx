@@ -9,14 +9,12 @@ import {
   BookOpenText,
   ChevronDown,
   FileBarChart2,
-  FlaskConical,
   Grid2x2Plus,
   Hexagon,
   Phone,
   Search,
   ShieldCheck,
   Sparkles,
-  Stethoscope,
   UsersRound
 } from "lucide-react";
 
